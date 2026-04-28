@@ -15,9 +15,12 @@ if (!$conn){
     echo "aman";
 }
 
-
-
-
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+$nama_mhs1 = trim($_POST['nama_mhs1']);
+$nim_mhs1 = trim($_POST['nim_mhs1']);
+$nama_mhs2 = trim($_POST['nama_mhs2']);
+$nim_mhs2 = trim($_POST['nim_mhs2']);
+}
 
 
 
