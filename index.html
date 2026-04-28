@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- hero section -->
+    <header>
+      <div class="hero">
+        <h1>Hallo Miaw</h1>
+        <p>Layanan Grooming Terbaiik untuk Hewan Kesayangan Kamu.</p>
+      </div>
+    </header>
+
+    <!-- main section -->
+    <section>
+      <form action="prosess.php" method="POST">
+        <!-- input data anggota kelompok -->
+        <div class="card">
+          <h2>Data Kelompok</h2>
+          <div class="form-grid">
+            <div class="form-klmpk">
+              <label for="nama_mhs1">Nama Mahasiswa 1</label>
+              <input
+                type="text"
+                id="nama_mhs1"
+                name="nama_mhs1"
+                placeholder="Masukan nama mahasiswa 1"
+                required
+              />
+            </div>
+            <div class="form-klmpk">
+              <label for="nim_mhs1">NIM Mahasiswa 1</label>
+              <input
+                type="text"
+                id="nim_mhs1"
+                name="nim_mhs1"
+                placeholder="Masukan nim mahasiswa 1"
+                required
+              />
+            </div>
+            <div class="form-klmpk">
+              <label for="nama_mhs2">Nama Mahasiswa 2</label>
+              <input
+                type="text"
+                id="nama_mhs2"
+                name="nama_mhs2"
+                placeholder="Masukan nama mahasiswa 2"
+                required
+              />
+            </div>
+            <div class="form-klmpk">
+              <label for="nim_mhs2">NIM Mahasiswa 2</label>
+              <input
+                type="text"
+                id="nim_mhs2"
+                name="nim_mhs2"
+                placeholder="Masukan nim mahasiswa 2"
+                required
+              />
+            </div>
+          </div>
+        </div>
+        <!-- data hewan peliharaan -->
+        <div class="card">
+          <h2>Data Hewan Peliharaan</h2>
+          <div class="form-grid">
+            <div class="form-hewan">
+              <label for="nama_pemilik">Nama Pemilik</label>
+              <input
+                type="text"
+                id="nama_pemilik"
+                name="nama_pemilik"
+                placeholder="nama pemilik"
+                required
+              />
+            </div>
+            <div class="form-hewan">
+              <label for="no_hp">No Hp</label>
+              <input
+                type="text"
+                id="no_hp"
+                name="no_hp"
+                placeholder="08xxxxxxxxx"
+                required
+              />
+            </div>
+            <div class="form-hewan">
+              <label for="nama_hewan">Nama Hewan</label>
+              <input
+                type="text"
+                id="nama_hewan"
+                name="nama_hewan"
+                placeholder="nama hewan"
+                required
+              />
+            </div>
+
+            <!-- dropdown jenis hewan -->
+            <div class="form-hewan">
+              <label for="jenis_hewan">Jenis Hewan</label>
+              <div class="select-wrap">
+                <select name="jenis_hewam" id="jenis_hewan" required>
+                  <option value="" disabled selected>
+                    -- Pilih Jenis Hewan --
+                  </option>
+                  <option value="anjing">Anjing</option>
+                  <option value="kucing">Kucing</option>
+                </select>
+              </div>
+            </div>
+            <!-- input berat hewan -->
+            <div class="form-hewan">
+              <label for="berat_hewan"> Berat Hewan (kg)</label>
+              <!-- menentukan tarif berdasarkan berat badan hewan -->
+              <input
+                type="number"
+                id="berat_hewan"
+                name="berat_hewan"
+                min="0.1"
+                max="100"
+                step="0.1"
+                placeholder="Contoh: 3.5"
+                required
+              />
+            </div>
+            <!-- dropdown ukuran hewan -->
+            <div class="form-hewan">
+              <label for="ukuran_hewan">Ukuran Hewan</label>
+              <div class="select-wrap">
+                <select name="ukuran_hewan" id="ukuran_hewan">
+                  <option value="" disabled selected>-- Pilih Ukuran --</option>
+                  <option value="Mini">Mini (≤ 5kg)</option>
+                  <option value="Kecil">Kecil (5-10kg)</option>
+                  <option value="Sedang">Sedang (10-25kg)</option>
+                  <option value="Besar">Besar (25+ kg)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div class="card">
+          <h2>Pilihan Paket Grooming</h2>
+
+          <!-- PROMO BANNER -->
+          <div class="promo-banner">
+            <span class="icon">🏷️</span>
+            <div>
+              <strong>Promo Diskon Otomatis!</strong>
+              Pesan lebih dari 3 layanan <em>atau</em> total harga di atas Rp
+              100.000 → langsung dapat diskon 10%! (Berdasarkan hasil NIM
+              kelompok = <strong>Ganjil</strong>)
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <!-- dropdown Paket utama -->
+            <div class="form-paket full">
+              <label for="paket">Paket Grooming Utama</label>
+              <div class="select-wrap">
+                <select id="paket" name="paket" required>
+                  <option value="" disabled selected>-- Pilih Paket --</option>
+                  <option value="Basic|75000">
+                    Paket Basic — Mandi + Blow Dry (Rp 75.000)
+                  </option>
+                  <option value="Standard|120000">
+                    Paket Standard — Mandi + Potong Kuku + Blow (Rp 120.000)
+                  </option>
+                  <option value="Premium|185000">
+                    Paket Premium — Full Grooming (Rp 185.000)
+                  </option>
+                  <option value="Spa|250000">
+                    Paket Spa — Aromaterapi + Full Grooming (Rp 250.000)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <!-- input jumlah layanan tambahan -->
+            <div class="form-paket">
+              <label for="layanan_tambahan">Jumlah Layanan Tambahan</label>
+              <!-- INPUT TYPE NUMBER - Jumlah tambahan layanan yang dipesan -->
+              <input
+                type="number"
+                id="layanan_tambahan"
+                name="layanan_tambahan"
+                min="0"
+                max="10"
+                value="0"
+                required
+              />
+            </div>
+
+            <!-- dropdown jenis layanan tambahan -->
+            <div class="form-paket">
+              <label for="jenis_tambahan">Jenis Layanan Tambahan</label>
+              <div class="select-wrap">
+                <select id="jenis_tambahan" name="jenis_tambahan">
+                  <option value="Tidak Ada|0">Tidak Ada</option>
+                  <option value="Ear Cleaning|25000">
+                    Ear Cleaning (Rp 25.000/layanan)
+                  </option>
+                  <option value="Vitamin Bulu|30000">
+                    Vitamin Bulu (Rp 30.000/layanan)
+                  </option>
+                  <option value="Parfum Premium|20000">
+                    Parfum Premium (Rp 20.000/layanan)
+                  </option>
+                  <option value="Anti Kutu|35000">
+                    Treatment Anti-Kutu (Rp 35.000/layanan)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <!-- radio button untuk Jadwal -->
+            <div class="form-group full">
+              <label>Jadwal Grooming yang Diinginkan</label>
+              <!-- radio button pilih salah satu waktu grooming -->
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="jadwal"
+                    value="Pagi (08.00 – 11.00)"
+                    required
+                  />
+                  Pagi (08.00–11.00)
+                </label>
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="jadwal"
+                    value="Siang (11.00 – 14.00)"
+                  />
+                  Siang (11.00–14.00)
+                </label>
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="jadwal"
+                    value="Sore (14.00 – 17.00)"
+                  />
+                  Sore (14.00–17.00)
+                </label>
+              </div>
+            </div>
+
+            <!-- radio button metode pembayaran -->
+            <div class="form-group full">
+              <label>Metode Pembayaran</label>
+              <!-- memilih salah satu metode pembayaran -->
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="metode_bayar"
+                    value="Cash"
+                    required
+                  />
+                  Cash
+                </label>
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="metode_bayar"
+                    value="Transfer Bank"
+                  />
+                  Transfer Bank
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="metode_bayar" value="QRIS" />
+                  QRIS
+                </label>
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="metode_bayar"
+                    value="OVO/GoPay/Dana"
+                  />
+                  E-Wallet
+                </label>
+              </div>
+            </div>
+
+            <!-- catatan -->
+            <div class="form-group full">
+              <label for="catatan">Catatan Khusus (Opsional)</label>
+              <input
+                type="text"
+                id="catatan"
+                name="catatan"
+                placeholder="Alergi, anjuran khusus, atau permintaan lainnya..."
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== SUBMIT ===== -->
+        <button type="submit" class="btn-submit">
+          Konfirmasi Reservasi Sekarang
+        </button>
+      </form>
+    </section>
+  </body>
+</html>
